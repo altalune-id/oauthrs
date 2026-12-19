@@ -136,7 +136,7 @@ func (v *Verifier) verifyJWT(ctx context.Context, raw string) (*Token, error) {
 	if err != nil {
 		return nil, fmt.Errorf("oauthrs: issuer metadata: %w", err)
 	}
-	jws, err := jose.ParseSigned(raw, meta.SigningAlgorithms())
+	jws, err := jose.ParseSignedCompact(raw, meta.SigningAlgorithms())
 	if err != nil || len(jws.Signatures) != 1 {
 		return nil, &InvalidTokenError{Reason: "not a single-signature JWS with an allowed alg", Err: err}
 	}
