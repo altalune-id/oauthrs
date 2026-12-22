@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/altalune-id/oauthrs/compare/v0.1.0...v0.1.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** require oidcrp v0.1.0 ([#14](https://github.com/altalune-id/oauthrs/issues/14)) ([fb3e4b3](https://github.com/altalune-id/oauthrs/commit/fb3e4b3f822f20f08969c6a87b10231fd2e902c2))
+
 ## 0.1.0 (2026-12-22)
 
 
