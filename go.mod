@@ -3,7 +3,7 @@ module github.com/altalune-id/oauthrs
 go 1.26.12
 
 require (
-	github.com/altalune-id/oidcrp v0.0.0-20261030070618-63bfc891ff35
+	github.com/altalune-id/oidcrp v0.1.0
 	github.com/go-jose/go-jose/v4 v4.1.9
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sync v0.25.0
