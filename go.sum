@@ -1,5 +1,5 @@
-github.com/altalune-id/oidcrp v0.0.0-20261030070618-63bfc891ff35 h1:kpCHHP/AyfmgAkVWq34Kyc3kD/dQP2lFymwMOi531Ro=
-github.com/altalune-id/oidcrp v0.0.0-20261030070618-63bfc891ff35/go.mod h1:OV58ZY3u9PZ3apy6RtVsIxQdefRUbZjGJLDYexPErNM=
+github.com/altalune-id/oidcrp v0.1.0 h1:BU8jVOpoobFOg95Lm0UJv4m3jICcT1hh7ItkhXEe17k=
+github.com/altalune-id/oidcrp v0.1.0/go.mod h1:XItm150eiv1b13scGPpk1lDh8l00JaMzIRjh30ZzUKY=
 github.com/go-jose/go-jose/v4 v4.1.9 h1:pKfeQkig1NmgK4hJrZYXLEYURXfoJB61Larw0uIW4gY=
 github.com/go-jose/go-jose/v4 v4.1.9/go.mod h1:x4oUasVrzR7071A4TnHLGSPpNOm2a21K9Kf04k1rs08=
 github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWDWE=
